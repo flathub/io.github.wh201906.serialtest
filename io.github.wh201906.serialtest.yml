@@ -20,8 +20,8 @@ modules:
       - LIBDIR=/app/lib
     sources:
       - type: archive
-        url: https://www.qcustomplot.com/release/2.1.1/QCustomPlot-source.tar.gz
-        sha256: 5e2d22dec779db8f01f357cbdb25e54fbcf971adaee75eae8d7ad2444487182f
+        url: https://www.qcustomplot.com/release/2.1.2/QCustomPlot-source.tar.gz
+        sha256: 80ffa7d3accc78bcffb9cf77bb6cdae25b6d72d62bc328f50ef7f7b60ab83f58
         x-checker-data:
           type: html
           url: https://www.qcustomplot.com/index.php/download
